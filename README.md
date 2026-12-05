@@ -45,6 +45,7 @@ APIs you can call to get leads and business data without enterprise contracts.
 
 Browser extensions for prospecting and lead capture.
 
+- [GMapsScraper AI](https://gmapsscraper.io) - Google Maps lead extractor via Chrome extension, REST API, and MCP. Open source: https://github.com/gmapsscraper/gmapsscraper. Freemium.
 - [Hunter.io Extension](https://hunter.io/chrome) - Find email addresses on any website. Free tier available.
 - [Apollo.io Extension](https://www.apollo.io/) - B2B contact database with LinkedIn integration.
 - [Lusha](https://www.lusha.com/) - Find phone numbers and emails from LinkedIn profiles.
