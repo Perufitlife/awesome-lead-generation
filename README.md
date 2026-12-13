@@ -89,6 +89,7 @@ Platforms and tools for managing the sales process.
 - [Lemlist](https://www.lemlist.com/) - Cold email outreach with personalization.
 - [Woodpecker](https://woodpecker.co/) - Cold email tool with follow-up automation.
 - [Mixmax](https://www.mixmax.com/) - Email tracking and scheduling for Gmail.
+- [Revenue Scout](https://revenuescout.ai/) - Finds and qualifies buying signals in public social posts and prepares replies for human review. Includes 2,000 one-time welcome credits that do not expire, with no credit card required.
 
 ### LinkedIn Tools
 
