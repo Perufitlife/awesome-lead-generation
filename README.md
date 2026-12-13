@@ -89,6 +89,7 @@ Platforms and tools for managing the sales process.
 - [Lemlist](https://www.lemlist.com/) - Cold email outreach with personalization.
 - [Woodpecker](https://woodpecker.co/) - Cold email tool with follow-up automation.
 - [Mixmax](https://www.mixmax.com/) - Email tracking and scheduling for Gmail.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - Free B2B CRM with an OAuth MCP connector for managing lead lists and deals. Paid plans and enrichment credits support workflows such as qualification by offer and personalized outreach drafts for review.
 
 ### LinkedIn Tools
 
