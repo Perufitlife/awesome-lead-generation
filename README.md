@@ -147,6 +147,7 @@ Platforms and tools for managing the sales process.
 - [Datanyze](https://www.datanyze.com/) - Technographics and contact data.
 - [BuiltWith](https://builtwith.com/) - Website technology profiling.
 - [SimilarTech](https://www.similartech.com/) - Technology market intelligence.
+- [Leadsets](https://www.leadsets.ai) - B2B contact data API and remote MCP server for AI agents that searches people and companies, enriches records and verifies work emails.
 
 ---
 
